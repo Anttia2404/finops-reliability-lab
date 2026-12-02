@@ -1,0 +1,12 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Generated system reports
+reports/
+
+# Private keys
+*.pem
+*.key

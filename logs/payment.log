@@ -1,0 +1,8 @@
+INFO Payment service started
+INFO Transaction TX001 successful
+ERROR Transaction TX002 timeout
+WARNING CPU usage above 80%
+INFO Transaction TX003 successful
+ERROR Database connection failed
+ERROR Transaction TX004 timeout
+INFO Health check passed
